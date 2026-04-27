@@ -11,7 +11,7 @@
 - 💼 Working professionally as a developer, building production systems used by 1,000+ users
 - 🎯 Focused on **Fullstack development** with strong interest in low-level systems, networking and architecture
 - 🌱 Currently studying: Go in depth and network protocols
-- 🌎 Fluent in English · Open to remote opportunities worldwide
+- 🌎 Fluent in English
 
 ---
 
